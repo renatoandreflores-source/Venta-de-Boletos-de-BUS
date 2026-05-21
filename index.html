@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+<hmtl lang="es">
+
+  <head>
+
+    <meta="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Simulador de Venta de Boletos de Bus</title>
+
+  </head>
+
+  <body>
+
+    <h1>Venta de Boletos de bus</h1>
+
+    <label>Asientos:</label>
+    
+    <select id="asiento">
+
+      <option value="1">Económico</option>
+
+      <option value="2">Semi-Cama</option>
+
+      <option value="3">Cama</option>
+
+      <option value="4">VIP</option>
+
+    </select>
+
+    <br><br>
+
+    <label>Cantidad:</label>
+
+    <input type="text" id="cantidad">
+
+    <br><br>
+
+    <button onclick="comprar()">Comprar</button>
+
+    <h3 id="respuesta"></h3>
+
+    <script src="script.js"></script>
+
+  </body>
+
+</hmtl>
